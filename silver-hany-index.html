@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silver Hany</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080808;color:#fff;font-family:Tahoma,Arial,sans-serif;text-align:center}
+.container{max-width:480px;margin:auto;padding:28px 20px}
+.logo{width:110px;height:110px;border:2px solid #d6ae55;border-radius:50%;margin:15px auto;display:flex;align-items:center;justify-content:center;color:#e8c36c;font-size:28px;font-weight:bold;box-shadow:0 0 25px #b68a343d}
+h1{color:#e8c36c;font-size:32px;margin:12px}
+.desc{color:#ccc;line-height:2}
+.line{height:1px;background:linear-gradient(90deg,transparent,#d6ae55,transparent);margin:25px 0}
+.btn{display:block;text-decoration:none;color:#e8c36c;border:1px solid #c49b4c;padding:15px;border-radius:12px;margin:12px 0;font-size:17px;transition:.2s}
+.btn:active{background:#c49b4c;color:#000}
+.gold{background:linear-gradient(135deg,#f0d58c,#a77b2c);color:#111;font-weight:bold}
+h3{color:#e8c36c;margin-top:25px}
+.qr{background:white;display:inline-block;padding:12px;border-radius:15px;margin:15px}
+.qr img{width:180px;height:180px;display:block}
+.copy{cursor:pointer;background:none;font:inherit;width:100%}
+footer{color:#888;font-size:12px;margin-top:35px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="logo">SH</div>
+<h1>Silver Hany</h1>
+<p class="desc">فضه وهدايا ومشغولات متنوعه<br>أناقتك تبدأ من التفاصيل ✨</p>
+<div class="line"></div>
+<h3>تواصل معنا</h3>
+<a class="btn gold" href="https://wa.me/201114011505">💬 تواصل واتساب</a>
+<a class="btn" href="tel:01114011505">📞 اتصال مباشر</a>
+<a class="btn" href="https://www.facebook.com/share/18xCdqjwEH/?mibextid=wwXIfr">📘 Facebook</a>
+<a class="btn" href="https://www.instagram.com/hany_nezlauy">📸 Instagram</a>
+<a class="btn" href="https://www.tiktok.com/@silverhany1">🎵 TikTok</a>
+<div class="line"></div>
+<h3>طرق الدفع</h3>
+<button class="btn copy" onclick="copyText('01114011505')">💳 اتصالات كاش — 01114011505</button>
+<button class="btn copy" onclick="copyText('mekhaeil.bbawy@instapay')">💜 InstaPay — نسخ العنوان</button>
+<p id="msg" style="color:#e8c36c"></p>
+<div class="line"></div>
+<h3>موقعنا على الخريطة</h3>
+<a class="btn" href="https://maps.app.goo.gl/TXSSRLgHTttnk77D9">📍 اعرف مكاننا</a>
+<div class="line"></div>
+<h3>امسح الباركود للتواصل معنا</h3>
+<div class="qr"><img id="qr" alt="QR Code"></div>
+<p class="desc">Silver Hany — فضة وهدايا ومشغولات متنوعة</p>
+<footer>جميع الحقوق محفوظة © Silver Hany</footer>
+</div>
+<script>
+function copyText(value){
+ navigator.clipboard.writeText(value).then(()=>{
+ document.getElementById('msg').innerText='تم نسخ البيانات بنجاح ✓';
+ }).catch(()=>{
+ document.getElementById('msg').innerText='تعذر النسخ، حاول مرة أخرى';
+ });
+}
+document.getElementById('qr').src='https://api.qrserver.com/v1/create-qr-code/?size=200x200&data='+encodeURIComponent(window.location.href);
+</script>
+</body>
+</html>
